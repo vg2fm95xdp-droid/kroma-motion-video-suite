@@ -1,0 +1,26 @@
+{
+  "name": "Kroma Motion — Pro Video Suite",
+  "short_name": "Kroma Motion",
+  "description": "Professional mobile video editing suite for iPhone with timeline editing, 28+ film & cinema filters, Light Room relighting & textures, Pencil Sketch & Anime video transformation, GIF studio, and native email sharing.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0b0d",
+  "theme_color": "#0a0b0d",
+  "categories": ["video", "photography", "creativity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
